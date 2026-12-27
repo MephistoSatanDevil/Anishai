@@ -22,7 +22,7 @@ ALWAYS
 
     // convert strings to UTF-8 for BGEE/BG2EE
     ACTION_DEFINE_ARRAY cdreload BEGIN setup END
-    ACTION_DEFINE_ARRAY cdnoconvert BEGIN ee END // List of tra files that contain ONLY strings for the WeiDU installer and NOT game content
+    ACTION_DEFINE_ARRAY cdnoconvert BEGIN ee install END // List of tra files that contain ONLY strings for the WeiDU installer and NOT game content
     LAF HANDLE_CHARSETS INT_VAR infer_charsets = 1 STR_VAR tra_path = ~anishai/languages~ noconvert_array = cdnoconvert reload_array = cdreload END
 
   END
@@ -53,11 +53,11 @@ LANGUAGE ~Russian (prowler)~
          ~anishai/languages/english/Setup.tra~
          ~anishai/languages/russian/Setup.tra~
 
-LANGUAGE ~Schinese~
+LANGUAGE ~Simplified Chinese~
          ~schinese~
          ~anishai/languages/english/Setup.tra~
          ~anishai/languages/schinese/Setup.tra~
-
+         ~anishai/languages/schinese/install.tra~
 BEGIN @0
 
 ACTION_IF GAME_IS ~bg2ee eet~ BEGIN
